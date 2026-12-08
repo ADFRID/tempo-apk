@@ -1,0 +1,11 @@
+{
+  "appId": "com.tempo.planner",
+  "appName": "Tempo",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#1C1C1A"
+    }
+  }
+}
